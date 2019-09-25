@@ -4,6 +4,8 @@ This is done by starting another instance of the ledserver jar file with the `-C
 ## Commands
 ### `quit`
 Stops the server and exits the command line connection.
+### `exit`
+Exits the command line connection (server continues to run).
 ### `debug`
 Change logging level to debug.
 ### `trace`
