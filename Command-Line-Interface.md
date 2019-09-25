@@ -1,5 +1,9 @@
 The AnimatedLEDStripServer supports connecting to it with a command line interface from the same device.
-This is done by starting another instance of the ledserver jar file with the `-C` flag.
+This interface will receive all logging outputs and can control the server by running commands listed
+below.
+
+## Connecting
+Start another instance of the ledserver jar file with the `-C` flag.
 
 ## Commands
 ### `quit`
