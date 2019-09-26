@@ -4,7 +4,7 @@ Animations can be started by clients (using the [AnimatedLEDStripClient](https:/
 ## Server
 - [Raspberry Pi](https://github.com/AnimatedLEDStrip/AnimatedLEDStripPiServerExample)
 
-The AnimatedLEDStripServer is combined with a device library to run a server on that device.
+The AnimatedLEDStripServer library is combined with a device library to run a server on that device.
 Both are added to the pom.xml as dependencies and a short main method is added.
 
 Example main method:
