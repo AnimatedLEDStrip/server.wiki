@@ -1,7 +1,7 @@
 The AnimatedLEDStripServer is designed to run animations on a LED strip in parallel.
 Animations can be started by clients (using the [AnimatedLEDStripClient](https://github.com/AnimatedLEDStrip/AnimatedLEDStripClient) library).
 
-## Executable Server
+## Server
 - [Raspberry Pi](https://github.com/AnimatedLEDStrip/AnimatedLEDStripPiServerExample)
 
 The AnimatedLEDStripServer is combined with a device library to run a server on that device.
@@ -27,7 +27,7 @@ for an example of how to create a server executable.
 - [Raspberry Pi (AnimatedLEDStripPi)](https://github.com/AnimatedLEDStrip/AnimatedLEDStripPi)
 
 ### Creating a Device Library
-New libraries are fairly simple to create. They must include at least three classes,
+New device libraries are fairly simple to create. They must include at least three classes,
 one that extends `AnimatedLEDStrip`, one that extends `AnimatedLEDStripNonConcurrent`, and one
 that implements `LEDStripInterface`. The `ledStrip` property of `AnimatedLEDStrip` and `AnimatedLEDStripNonConcurrent`
 must be overridden with an instance of the class implementing `LEDStripInterface`.
