@@ -1,5 +1,5 @@
 # Creating a Server
-The AnimatedLEDStripServer library is combined with a device library to run a server on that device.
+The AnimatedLEDStripServer library is combined with a [device library](Device-Libraries) to run a server on that device.
 Both are added to the pom.xml as dependencies and a short main method is added.
 
 Example main method:
