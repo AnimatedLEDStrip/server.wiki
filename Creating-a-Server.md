@@ -10,7 +10,7 @@ fun main(args: Array<String>) {
 ```
 Replace `AnimatedLEDStripPi::class` with the class from the device library being used.
 
-See the [AnimatedLEDStripPiServerExample](https://github.com/AnimatedLEDStrip/AnimatedLEDStripPi)
+See the [AnimatedLEDStripPiServerExample](https://github.com/AnimatedLEDStrip/AnimatedLEDStripPiServerExample)
 for an example of how to create a server executable.
 
 ## Examples
