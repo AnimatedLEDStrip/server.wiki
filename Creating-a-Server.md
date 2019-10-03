@@ -5,12 +5,7 @@ Both are added to the pom.xml as dependencies and a short main method is added.
 Example main method:
 ```
 fun main(args: Array<String>) {
-    val cmdLine = DefaultParser().parse(options, args)
-
-    if (cmdLine.hasOption("C"))
-        CommandLine().loop()
-    else
-        AnimatedLEDStripServer(args, AnimatedLEDStripPi::class).start().waitUntilStop()
+    startServer(args, AnimatedLEDStripPi::class)
 }
 ```
 Replace `AnimatedLEDStripPi::class` with the class from the device library being used.
