@@ -19,12 +19,12 @@ The AnimatedLEDStripServer can be configured via the command line or with a file
 
 ## `led.config` Options
 ### `numLEDs`
-The number of LEDs in the strip can be set using `numLEDs=#`. The default is 240 LEDs.
+The number of LEDs in the strip can be set using `numLEDs=#`. The default is `240`.
 ### `persist`
 The server will persist animations across restarts if persist is set to true using `persist=true`.
-The default is false.
+The default is `false`.
 ### `pin`
-The pin can be set using `pin=#`. The default is pin 12.
+The pin can be set using `pin=#`. The default is pin `12`.
 ### `ports`
 The ports used can be set using a space-delimited list of port numbers (e.g. `ports=5 6`).
 ### `renders`
