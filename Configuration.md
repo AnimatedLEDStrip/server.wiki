@@ -9,11 +9,12 @@ The AnimatedLEDStripServer can be configured via the command line or with a file
 - `-q` - Disable log outputs
 - `-E` - Emulate the LED strip
 - `-f FILE` - Specify the properties file
-- `-o FILE` - Specify the image debugging output file
-- `-r RENDERS` - Specify the number of renders between saves
 - `-i` - Enable image debugging
+- `-o FILE` - Specify the output file name for image debugging
+- `-r RENDERS` - Specify the number of renders between saves
 - `-P` - Persist animations across restarts
 - `-T` - Run test animation
+- `-L PORT` - Specify local connection port number
 - `-C` - Connect to a running server with a command line
 
 ## `led.config` Options
