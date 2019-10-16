@@ -1,5 +1,5 @@
 # Configuration
-The AnimatedLEDStripServer can be configured via the command line or with a file called `led.config`.
+The AnimatedLEDStripServer can be configured via the command line and/or with a file called `led.config`.
 
 ## Command Line Options
 
