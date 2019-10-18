@@ -3,7 +3,8 @@ This interface will receive all logging outputs and can control the server by ru
 below.
 
 ## Connecting
-Start another instance of the ledserver jar file with the `-C` flag.
+Start another instance of the ledserver jar file with the `-C` flag. To use a port other than the default
+`1118`, add the `-L PORT` flag.
 
 ## Commands
 ### `quit`
