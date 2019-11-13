@@ -28,4 +28,4 @@ End a specific running animation.
 ### `end all`
 End all running animations.
 ### `help`
-Show a help message
+Show a help message.
